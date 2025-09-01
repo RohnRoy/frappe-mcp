@@ -1,0 +1,11 @@
+*.pyc
+*.pyo
+*.swp
+__pycache__/
+node_modules/
+*.egg-info/
+*.log
+*.sqlite3
+*.db
+dist/
+build/
