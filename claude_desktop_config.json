@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "frappe-mcp": {
+      "command": "/home/rohn-roy/frappe-bench/env/bin/python",
+      "args": [
+        "-m",
+        "mcp_integration.mcp_stdio"
+      ],
+      "cwd": "/home/rohn-roy/frappe-bench",
+      "env": {
+        "FRAPPE_SITE": "mcp.local"
+      }
+    }
+  }
+}
